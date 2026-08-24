@@ -1,0 +1,17 @@
+import { defineConfig } from 'vitest/config';
+
+export default defineConfig({
+  base: './',
+  server: {
+    port: 3000,
+    open: false,
+    host: true,
+  },
+  build: {
+    target: 'esnext',
+    assetsInlineLimit: 4096,
+  },
+  test: {
+    environment: 'happy-dom',
+  },
+});

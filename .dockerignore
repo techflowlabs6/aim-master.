@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+dist
+coverage
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.md
+!PRODUCTION_APPLICATION_ENGINEERING_STANDARD.md
+!README.md
